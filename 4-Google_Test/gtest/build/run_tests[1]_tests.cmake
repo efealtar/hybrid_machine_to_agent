@@ -1,0 +1,7 @@
+add_test([=[CalculatorTest.HandlesPositiveNumbers]=]  /home/efe/Desktop/my_project/build/run_tests [==[--gtest_filter=CalculatorTest.HandlesPositiveNumbers]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[CalculatorTest.HandlesPositiveNumbers]=]  PROPERTIES WORKING_DIRECTORY /home/efe/Desktop/my_project/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[CalculatorTest.HandlesNegativeNumbers]=]  /home/efe/Desktop/my_project/build/run_tests [==[--gtest_filter=CalculatorTest.HandlesNegativeNumbers]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[CalculatorTest.HandlesNegativeNumbers]=]  PROPERTIES WORKING_DIRECTORY /home/efe/Desktop/my_project/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[CalculatorTest.HandlesZero]=]  /home/efe/Desktop/my_project/build/run_tests [==[--gtest_filter=CalculatorTest.HandlesZero]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[CalculatorTest.HandlesZero]=]  PROPERTIES WORKING_DIRECTORY /home/efe/Desktop/my_project/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  run_tests_TESTS CalculatorTest.HandlesPositiveNumbers CalculatorTest.HandlesNegativeNumbers CalculatorTest.HandlesZero)

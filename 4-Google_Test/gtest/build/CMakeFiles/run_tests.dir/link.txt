@@ -1,0 +1,1 @@
+/usr/bin/g++ -g -Wl,--dependency-file=CMakeFiles/run_tests.dir/link.d CMakeFiles/run_tests.dir/tests/calculator_test.cpp.o -o run_tests  libapp_logic.a lib/libgtest_main.a lib/libgtest.a

@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -flto -Wl,--dependency-file=CMakeFiles/pybind_example.dir/link.d -shared  -o pybind_example.cpython-312-x86_64-linux-gnu.so CMakeFiles/pybind_example.dir/src/main.cpp.o

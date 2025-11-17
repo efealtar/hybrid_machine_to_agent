@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/efe/Desktop/single-dir/build",
+  "command": "/usr/bin/g++  -I/home/efe/Desktop/single-dir/include -g -o CMakeFiles/my_app.dir/src/main.cpp.o -c /home/efe/Desktop/single-dir/src/main.cpp",
+  "file": "/home/efe/Desktop/single-dir/src/main.cpp",
+  "output": "CMakeFiles/my_app.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/efe/Desktop/single-dir/build",
+  "command": "/usr/bin/g++  -I/home/efe/Desktop/single-dir/include -g -o CMakeFiles/my_app.dir/src/operations.cpp.o -c /home/efe/Desktop/single-dir/src/operations.cpp",
+  "file": "/home/efe/Desktop/single-dir/src/operations.cpp",
+  "output": "CMakeFiles/my_app.dir/src/operations.cpp.o"
+}
+]

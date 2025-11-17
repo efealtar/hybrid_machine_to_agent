@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/efe/Desktop/boost-lib/build",
+  "command": "/usr/bin/g++ -DBOOST_ATOMIC_DYN_LINK -DBOOST_ATOMIC_NO_LIB -DBOOST_FILESYSTEM_DYN_LINK -DBOOST_FILESYSTEM_NO_LIB  -g -std=gnu++17 -o CMakeFiles/my_app.dir/src/main.cpp.o -c /home/efe/Desktop/boost-lib/src/main.cpp",
+  "file": "/home/efe/Desktop/boost-lib/src/main.cpp",
+  "output": "CMakeFiles/my_app.dir/src/main.cpp.o"
+}
+]

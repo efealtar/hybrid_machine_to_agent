@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/efe/Desktop/2-creating-lib/build/libs/Math",
+  "command": "/usr/bin/g++  -I/home/efe/Desktop/2-creating-lib/libs/Math/include -g -o CMakeFiles/Math.dir/src/operations.cpp.o -c /home/efe/Desktop/2-creating-lib/libs/Math/src/operations.cpp",
+  "file": "/home/efe/Desktop/2-creating-lib/libs/Math/src/operations.cpp",
+  "output": "libs/Math/CMakeFiles/Math.dir/src/operations.cpp.o"
+},
+{
+  "directory": "/home/efe/Desktop/2-creating-lib/build/app",
+  "command": "/usr/bin/g++  -I/home/efe/Desktop/2-creating-lib/libs/Math/include -g -o CMakeFiles/my_app.dir/main.cpp.o -c /home/efe/Desktop/2-creating-lib/app/main.cpp",
+  "file": "/home/efe/Desktop/2-creating-lib/app/main.cpp",
+  "output": "app/CMakeFiles/my_app.dir/main.cpp.o"
+}
+]

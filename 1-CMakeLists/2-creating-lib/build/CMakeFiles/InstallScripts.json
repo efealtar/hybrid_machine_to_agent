@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/efe/Desktop/2-creating-lib/build/cmake_install.cmake",
+		"/home/efe/Desktop/2-creating-lib/build/libs/Math/cmake_install.cmake",
+		"/home/efe/Desktop/2-creating-lib/build/app/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

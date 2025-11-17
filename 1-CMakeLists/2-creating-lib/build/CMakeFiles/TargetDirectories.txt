@@ -1,0 +1,8 @@
+/home/efe/Desktop/2-creating-lib/build/CMakeFiles/edit_cache.dir
+/home/efe/Desktop/2-creating-lib/build/CMakeFiles/rebuild_cache.dir
+/home/efe/Desktop/2-creating-lib/build/libs/Math/CMakeFiles/Math.dir
+/home/efe/Desktop/2-creating-lib/build/libs/Math/CMakeFiles/edit_cache.dir
+/home/efe/Desktop/2-creating-lib/build/libs/Math/CMakeFiles/rebuild_cache.dir
+/home/efe/Desktop/2-creating-lib/build/app/CMakeFiles/my_app.dir
+/home/efe/Desktop/2-creating-lib/build/app/CMakeFiles/edit_cache.dir
+/home/efe/Desktop/2-creating-lib/build/app/CMakeFiles/rebuild_cache.dir
